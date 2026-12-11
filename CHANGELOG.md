@@ -6,6 +6,18 @@ All notable changes to this project are documented here. Format follows
 
 ## [Unreleased]
 
+## [1.2.4] - 2026-12-11
+
+### Changed
+
+- **This project has moved.** The desktop app is now part of
+  [slr-pipeline](https://github.com/nayeem-hossain/slr-pipeline) and ships with
+  slr-pipeline 1.4.0, under its new name SLR Pipeline. Install it with
+  `pip install "slr-pipeline[gui]"`, after `pip uninstall slr-pipeline-ui`
+  (both packages provide the same commands). Your reviews and API keys are not
+  affected. No code changes in this release; `slr-pipeline-ui` receives no
+  further updates.
+
 ## [1.2.3] - 2026-11-27
 
 ### Fixed

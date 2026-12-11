@@ -1,7 +1,7 @@
 [project]
 name = "slr-pipeline-ui"
-version = "1.2.3"
-description = "Desktop app for running a systematic literature review end to end: search, dedup, screening, full-text assessment, extraction, PRISMA 2020 figures and an audit trail. A redesigned UI built on slr-pipeline."
+version = "1.2.4"
+description = "Moved: the desktop app is now part of slr-pipeline 1.4.0. Install it with: pip install \"slr-pipeline[gui]\"."
 readme = "README.md"
 requires-python = ">=3.10"
 # Covers the Python source and the desktop app's front end (src/) -- README.md,

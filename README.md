@@ -1,5 +1,18 @@
 # SLR Pipeline UI
 
+> **This project has moved.** The desktop app is now part of
+> [slr-pipeline](https://github.com/nayeem-hossain/slr-pipeline) and ships
+> with slr-pipeline 1.4.0, under its new name **SLR Pipeline**. Install it with:
+>
+> ```bash
+> pip install "slr-pipeline[gui]"
+> ```
+>
+> If you have `slr-pipeline-ui` installed, uninstall it first
+> (`pip uninstall slr-pipeline-ui`): both packages provide the same commands.
+> Your reviews and API keys are not affected. This repository is archived and
+> kept for its history; `slr-pipeline-ui` receives no further updates.
+
 A desktop app for running a systematic literature review (SLR) end to end:
 protocol, multi-source search, deduplication, title/abstract screening,
 full-text assessment, data extraction, quality appraisal, PRISMA 2020 figures
